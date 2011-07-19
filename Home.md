@@ -1,1 +1,1 @@
-Welcome to the Purugin wiki!
+[[Getting Started]] if you are new to Purugin and want some instructions.
