@@ -1,4 +1,5 @@
 There are three basic ways of getting blocks: 
+
 1. By location 
 1. By what you target
 1. Relative to an existing block
