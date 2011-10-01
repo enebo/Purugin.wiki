@@ -1,1 +1,0 @@
-[[Getting Started]] if you are new to Purugin and want some instructions.
