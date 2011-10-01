@@ -1,0 +1,31 @@
+##Console
+
+To send a message to the Craftbukkit console just use the console command:
+
+    console(message1, ..., messagen) 
+
+This behaves exactly the same as Kernel#print:
+
+    console 'Purugin stopped'
+
+##Yourself
+
+The real method for this is send_message.  This seemed too long and I got annoyed typing it, so I made an alias to a msg:
+
+    person.msg 'You have died'
+
+##Others
+
+send_message/msg on any object reference to another player:
+
+    world.players.each do { |p| p.send_message 'P0wnd' }
+
+##Colors
+
+You can use a variety of colors by including the Purugin::Colors module:
+
+    person.msg red('Wicked red error message')
+
+You can also use the colorize method:
+
+    person.msg colorize("{yellow}mellow{green}apple")
