@@ -8,6 +8,15 @@ The version numbers listed are of the format:
 
 Where the all but the last digit represent the Minecraft release and the last digit represents the particular release of Purugin against that version.  1.8.1.2 is the second release of Purugin which works for Minecraft 1.8.1.  Note, that if are running an older version of Minecraft server you can get the top-level Purugin.jar in the repository clone using these versions of git tags (if you don't understand this I recommend upgrading to the latest version).
 
+# Updating releases
+
+Using any Ruby 1.9 runtime:
+
+    git clone git://github.com/enebo/Purugin.git
+    ruby19 bin/install
+
+This retrieves all bits you need and puts them into ../minecraft.
+
 # 1.8.1.2 (flying wombat)
 
 This release does two things:
