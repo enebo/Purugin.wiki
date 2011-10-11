@@ -1,0 +1,30 @@
+# About releases
+
+All releases are listed here.  Note that running bin/install always retrieves the latest stable release.  If you upgrade your client past the version of Minecraft supported by Purugin, then you will need to wait until Purugin development catches up.
+
+The version numbers listed are of the format:
+
+   {1.8.1}.{n} 
+
+Where the all but the last digit represent the Minecraft release and the last digit represents the particular release of Purugin against that version.  1.8.1.2 is the second release of Purugin which works for Minecraft 1.8.1.  Note, that if are running an older version of Minecraft server you can get the top-level Purugin.jar in the repository clone using these versions of git tags (if you don't understand this I recommend upgrading to the latest version).
+
+# 1.8.1.2 (flying wombat)
+
+This release does two things:
+
+1. Bad loading on Ubuntu (possibly other envs)
+
+This fix addresses a problem reported on Ubuntu where the bootstrapping logic for Purugin.jar was not working using relative paths (which does work on Solaris, Windows, and MacOS).  If you get an error similiar to:
+
+    09:32:38 [SEVERE] LoadError: no such file to load -- bukkit
+      require at org/jruby/RubyKernel.java:1038 (root) at /purugin.rb:5
+
+Then upgrading (re-running bin/install) will fix this.
+
+2. Magical loading/reloading of purugins in your plugins directory based on mtime changes
+
+The second thing added to this release is experimental loading and reloading of purugins.  So if you copy a purugin into your plugins directly, then your minecraft server should detect this and automatically load the purugin.  If you edit a plugin already installed, then once you save you should get your purugin automatically reloaded!  Beware:  This is a new feature and there was some ugly-ish code to make this happen, so always be sure to make frequent backups of your world.  Also please open issues as you find them.
+
+# 1.8.1.1 (rubyconf)
+
+This was a baseline release for the rubyconf talk I was giving on modding Minecraft.
