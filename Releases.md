@@ -17,6 +17,17 @@ Using any Ruby 1.9 runtime:
 
 This retrieves all bits you need and puts them into ../minecraft.
 
+# 1.8.1.3 (we need 1.0)
+
+1. Purugins can be put into another directory instead of plugins by setting 'path' in Purugin's config.yml (thanks aumgn)
+1. Improve unloading of constants on dynamic reloads of purugins
+1. ports.rb example: colorize sign text
+1. new &0...&9 + &a..&f shorter colorization values (see minepedia and colors)
+1. Add block? and item? methods to PlayerInteractionEvent
+1. Material data no longer hardcoded in Purugin source files
+1. Event mappings to Bukkit equivalents no longer hardcoded in Purugin source files
+1. [BUG] Prevent ClassCastException with PluginEvent because of ServerListener (thanks aumgn)
+
 # 1.8.1.2 (flying wombat)
 
 This release does two things:
