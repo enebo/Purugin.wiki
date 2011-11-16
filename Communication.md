@@ -20,7 +20,7 @@ send_message/msg on any object reference to another player:
 
     world.players.each do { |p| p.send_message 'P0wnd' }
 
-If you want every one in every world you can:
+If you want every one in every world to see your message you can:
 
     server.broadcast_message "All may see this message"
 
