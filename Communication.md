@@ -33,3 +33,9 @@ You can use a variety of colors by including the Purugin::Colors module:
 You can also use the colorize method:
 
     person.msg colorize("{yellow}mellow{green}apple")
+
+You can also use the special hex values for shortening the string (important for things like signs):
+
+    sign.text = colorize("&4mellow&dapple")
+
+Accepted color values: &0 - {white}, &1 - {orange}, &2 - {magenta}, &3 - {lightblue}, &4 - {yellow}, &5 - {lime}, &6 - {pink}, &7 - {gray}, &8 - {lightgray},  &9 - {cyan},  &a - {purple},  &b - {blue}, &c - {brown}, &d - {green},  &e - {red}, &f - {black} 
