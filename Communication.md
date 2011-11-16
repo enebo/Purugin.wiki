@@ -20,6 +20,10 @@ send_message/msg on any object reference to another player:
 
     world.players.each do { |p| p.send_message 'P0wnd' }
 
+If you want every one in every world you can:
+
+    server.broadcast_message "All may see this message"
+
 ##Colors
 
 You can use a variety of colors by including the Purugin::Colors module:
