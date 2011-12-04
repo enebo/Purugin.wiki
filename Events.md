@@ -87,4 +87,4 @@ However, :player_join is one of many events which one can check for. These are a
 
 Most of it is self explanatory, but there are some things
 which require further documentation. Asides from that
-it's easy! Start modding!
+it's easy! Start modding!****__
