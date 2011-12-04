@@ -1,16 +1,16 @@
 In Purugin, there are many different symbols referring to many different events which you can
 check for in your plugin. the common syntax for an event triggered plugin is shown here:
-`class ExamplePlugin
-   include Purugin::Plugin, Purugin::Colors
-   description 'Example', 0.1
- 
-    def on_enable
-      event(:player_join) do |s|
-        server.broadcast_message yellow("#{s.display_name} has joined the game.")
+    `class ExamplePlugin
+       include Purugin::Plugin, Purugin::Colors
+       description 'Example', 0.1
+       
+        def on_enable
+          event(:player_join) do |s|
+            server.broadcast_message yellow("#{s.display_name} has joined the game.")
+          end
+        end
       end
-    end
-  end
-end`
+    end`
 
 This is only a very simple example which displays a message when someone joins the game,
 by checking for the :player_join event.
