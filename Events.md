@@ -1,7 +1,6 @@
 In Purugin, there are many different symbols referring to many different events which you can
 check for in your plugin. the common syntax for an event triggered plugin is shown here:
-`
-      class ExamplePlugin
+     `class ExamplePlugin
         include Purugin::Plugin, Purugin::Colors
         description 'Example', 0.1
         
@@ -11,8 +10,7 @@ check for in your plugin. the common syntax for an event triggered plugin is sho
           end
         end
       end
-    end
-`
+    end`
 
 This is only a very simple example which displays a message when someone joins the game,
 by checking for the :player_join event.
