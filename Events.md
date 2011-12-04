@@ -1,6 +1,6 @@
 In Purugin, there are many different symbols referring to many different events which you can
 check for in your plugin. the common syntax for an event triggered plugin is shown here:
-    `class ExamplePlugin
+`      class ExamplePlugin
        include Purugin::Plugin, Purugin::Colors
        description 'Example', 0.1
        
