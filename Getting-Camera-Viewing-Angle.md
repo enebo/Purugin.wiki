@@ -7,18 +7,22 @@ To do this, follow these simple steps.
 
 **1.** Create a basic player Movement Event
 
-    event(:player_move) do |e|
-      player = e.player
-    end
+```ruby
+event(:player_move) do |e|
+  player = e.player
+end
+```
 
 **2.** Add a variable which gets the viewing angle, and display it to the player
 
-    event(:player_move) do |e|
-      player = e.player
-      loc = player.eye_location
-      player.msg("Pitch: #{loc.pitch}")
-      player.msg("Yaw: #{loc.yaw}")
-    end
+```ruby
+event(:player_move) do |e|
+  player = e.player
+  loc = player.eye_location
+  player.msg("Pitch: #{loc.pitch}")
+  player.msg("Yaw: #{loc.yaw}")
+end
+```
 
 **3.** ???
 
