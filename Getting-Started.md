@@ -1,3 +1,9 @@
+[Note: The long-term plan is to create a full installer.  Git is a little too developer centric for people who just want to use already written Purugins.]
+
+Pre-requisites (using install):
+1. git
+1. ruby (any version)
+
 For latest release of Purugin:
 
 1. git clone git@github.com:enebo/Purugin.git
