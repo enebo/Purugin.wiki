@@ -10,7 +10,7 @@ Welcome to the documentation of Purugin.  Please consider contributing content t
 
 # Programming in Purugin
 
-[[First-Purugin]] - TODO: Walk new user through their first Purugin
+[[First-Purugin]] - Walk new user through their first Purugin
 
 [[Communication]] - How to talk to others
 
