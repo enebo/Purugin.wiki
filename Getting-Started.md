@@ -1,4 +1,29 @@
-Here are the simple instructions:
+For latest release of Purugin:
+
+1. git clone git@github.com:enebo/Purugin.git
+1. ruby ./bin/install # This downloads craftbukkit, jruby-complete and other essentials and puts into ../minecraft
+1. cd ../minecraft
+1. run.sh (or run.bat) 
+
+For testers on unreleased versions of Purugin:
+
+1. git clone git@github.com:enebo/Purugin.git
+1. ruby ./bin/install
+1. cp Purugin.jar ../minecraft/plugins/Purugin.jar
+1. cd ../minecraft
+1. run.sh (or run.bat)
+
+For Purugin developers:
+
+1. git clone git@github.com:enebo/Purugin.git
+1. ruby ./bin/install
+1. Hack purugin source
+1. ant
+1. cp dist/Purugin.jar ../minecraft/plugins/Purugin.jar
+1. cd ../minecraft
+1. run.sh (or run.bat)
+
+Manual setup without using install:
 
 1. Download and setup CraftBukkit: [[http://wiki.bukkit.org/Setting_up_a_server]]. CraftBukkit is a wrapper to run your minecraft server and it supports extra features like running multiple worlds in a single CraftBukkit instance (these instructions will also provide instructions for downloading minecraft_server.jar as well).
 2. Download jruby: [[http://www.jruby.org/download]].  You want a version of [[jruby-complete.jar|http://jruby.org.s3.amazonaws.com/downloads/1.6.3/jruby-complete-1.6.3.jar]]. It is easiest to put this into the same directory where you installed CraftBukkit. 
