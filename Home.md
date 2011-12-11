@@ -2,8 +2,24 @@ Welcome to the documentation of Purugin.  Please consider contributing content t
 
 # Installation and Setup
 
-[[GettingStarted]] - Will show you how to get up and going
-[[AboutReleases]] - Explains how releases are numbered versus Minecraft releases
+[[Getting-Started]] - Will show you how to get up and going
+
+[[Releases]] - Explains how releases are numbered versus Minecraft releases
+
+[[Notable-Plugins]] - Get some pre-made Purugins
 
 # Programming in Purugin
+
+[[First-Purugin]] - TODO: Walk new user through their first Purugin
+
+[[Communication]] - How to talk to others
+
+[[Commands]] - How to write commands
+
+[[Events]] - How to work with Events
+
+[[FindingBlocks]] - How to interact with Blocks
+
+[[Tasks]] - Running stuff in the background
+
 
