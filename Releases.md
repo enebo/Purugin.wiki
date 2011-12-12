@@ -19,6 +19,7 @@ This retrieves all bits you need and puts them into ../minecraft.
 
 # 1.0.0.1 (a long time coming)
 
+1. Uses first recommended build of Craftbukkit known to work with Minecraft 1.0.0
 1. Permissions removed from install (manually install permission plugin of choice)
 1. Data directories lazily created when/if accessed
 1. Add new Purugin::[[Tasks]] module (sync_task, async_task)
