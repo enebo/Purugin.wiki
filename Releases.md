@@ -17,6 +17,24 @@ Using any Ruby 1.9 runtime:
 
 This retrieves all bits you need and puts them into ../minecraft.
 
+# 1.0.0.1 (a long time coming)
+
+1. Permissions removed from install (manually install permission plugin of choice)
+1. Data directories lazily created when/if accessed
+1. Add new Purugin::[[Tasks]] module (sync_task, async_task)
+1. New predicates for World (e.g. world.nether?, world.normal?, etc...)
+1. New generic World.is? :my_custom_world
+1. Fix #7: Purugin fails to start (paths with spaces or other special chars)
+1. Lots of new Entity predicate (e.g. entity.cow? + generic entity.is? :cow)
+1. Action now has predicates: clicked_air? and clicked_block?
+1. Added Marv Cool tunnel generator (examples/generators/tunnel.rb)
+1. Add block.rotate(face, direction) by Marv Cool
+1. Add block.break!(drop_it, replace_it_with) by Marv Cool
+1. Add HumanEntity.mode(:creative) for switching modes
+1. Added Thomas Dervan game_mode plugin (examples/game_mode.rb)
+1. Bouncer now reads bouncer.material config for setting bounce material by Chaazd
+1. Every Event type which has enums also have predicates (PlayerFishEvent.fishing?)
+
 # 1.8.1.3 (we need 1.0)
 
 1. Purugins can be put into another directory instead of plugins by setting 'path' in Purugin's config.yml (thanks aumgn)
