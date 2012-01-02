@@ -24,13 +24,20 @@ down-cased and capitalized. These are the different values which it may return:
 ###set_crop_state()
 set_crop_state() will change the state of growth of the crop block you are referencing with this method.
 These are the different parameters you can use with this method:
-**SEEDED**-State when first seeded. 
+**SEEDED**-State when first seeded.
+ 
 **GERMINATED**-First growth stage. 
+
 **VERY_SMALL**-Second growth stage. 
+
 **SMALL**-Third growth stage. 
+
 **MEDIUM**-Fourth growth stage. 
+
 **TALL**-Fifth growth stage. 
-**VERY_TALL**-Almost ripe stage. 
+
+**VERY_TALL**-Almost ripe stage.
+ 
 **RIPE**-Ripe stage.
 ##Biome and Light-Level
 These two commands are quite useful for certain block-based plugins. Although these are the only ones implemented, many more biome-based methods are to come.
