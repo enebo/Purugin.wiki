@@ -89,6 +89,3 @@ Here are a list of values this method can return:
 **Mushroom_island**
 
 **Mushroom_shore**
-###light_level
-This method returns the current light level of the block you are referencing. It will return values 1-15 accordingly.
-I-E 'grass.light_level => 15'
