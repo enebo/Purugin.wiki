@@ -17,6 +17,14 @@ Using any Ruby 1.9 runtime:
 
 This retrieves all bits you need and puts them into ../minecraft.
 
+# 1.1.0.1 (no codeword to see here)
+
+1. New kind method for entity (an_entity.kind -> :cow)
+1. New name method for entity (an_entity.name -> 'Cow')
+1. Any material can ask if it is solid (stone_block.solid? -> true)
+1. Sync'd entities with 1.1 (new lava_slime and snow_man)
+1. Metaprogramming magic to define all event listeners (was manually sync'd -- and was a little out of date)
+
 # 1.0.0.1 (a long time coming)
 
 1. Uses first recommended build of Craftbukkit known to work with Minecraft 1.0.0
