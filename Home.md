@@ -20,6 +20,8 @@ Welcome to the documentation of Purugin.  Please consider contributing content t
 
 [[FindingBlocks]] - How to interact with Blocks
 
+[[PluginDependencies]] - How to interact with other registered Plugins/Purugins
+
 [[Tasks]] - Running stuff in the background
 
 
