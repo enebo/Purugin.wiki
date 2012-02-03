@@ -53,7 +53,7 @@ optional and required will define a method with the same name as the plugin (if 
 
 Bukkit (layer underneath Purugin) provides a way of advertising services and an API for providing implementations for those services.  We will use Vault as a real world example. Vault provides a common set of services for Economy, Chat, and Permissions.  The rational for providing services is that many many implementations of these three types of services exist, but they all have slightly different APIs.  By creating Vault, then all these various implementations can _provide_ an implementation for the Vault service.  Then server maintainers can pick the individual implementation they like best, but still write all their plugins based on the common Vault API.
 
-Purugin provides a mechanism via either Optional or Required for hooking up to individual services:
+Purugin provides a mechanism via either _optional_ or _required_ for hooking up to individual services:
 
 ```ruby
     class MyPlugin
@@ -75,6 +75,8 @@ In this example, we say we that we require the Vault plugin and that we want an 
      end
    end
 ```
+
+Note: To try this example out you will have needed to download Vault and an economy-implementing plugin like iConomy.
 
 ## Purugin module inclusion
 
