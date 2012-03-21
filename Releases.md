@@ -19,7 +19,7 @@ This retrieves all bits you need and puts them into ../minecraft.
 # 1.2.3.1 (annotation land)
 
 1. Based on latest promoted beta API build of craftbukkit (see bits.yml for which ones if you manually install)
-1. Add new support for services (see PluginDependencies).
+1. Add new support for services (see [[PluginDependencies]]).
 1. Massive fixes for new Bukkit API changes
 
 # 1.1.0.1 (no codeword to see here)
