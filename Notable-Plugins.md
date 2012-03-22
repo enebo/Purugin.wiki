@@ -6,3 +6,5 @@
 * Purugin Essentials - https://github.com/chase4926/pEssentials
 
     Purugin Essentials contains a bunch of commands that are essential on any server, such as healing, switching your gamemode easily, and teleporting to coordinates.
+
+* bastardkit - https://bitbucket.org/mml/bastardkit/wiki/Home
