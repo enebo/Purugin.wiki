@@ -16,6 +16,10 @@ Using any Ruby 1.9 runtime:
     ruby19 bin/install
 
 This retrieves all bits you need and puts them into ../minecraft.
+# 1.2.4.1 (doh...24 hour release)
+
+1. Updated bits.yml to use DEVELOPMENT build of 1.2.4 of craftbukkit.jar
+
 # 1.2.3.1 (annotation land)
 
 1. Based on latest promoted beta API build of craftbukkit (see bits.yml for which ones if you manually install)
