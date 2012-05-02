@@ -21,7 +21,8 @@ However, :player_join is one of many events which one can check for. These are a
 
 
 
-`:block_break
+```
+:block_break
 :block_burn
 :block_canbuild
 :block_damage
@@ -85,7 +86,8 @@ However, :player_join is one of many events which one can check for. These are a
 :custom_event
 :lightning_strike
 :weather_change
-:thunder_change`
+:thunder_change
+```
 
 
 Most of it is self explanatory, but there are some things
