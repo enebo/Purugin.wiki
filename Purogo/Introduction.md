@@ -1,0 +1,16 @@
+# Introduction
+
+Purogo (Pronounced "Pro-go") is inspired from the educational language Logo.  Most of us know it based on its graphics library "Turtle Graphics".  Purogo, is just a 3-dimensional version of turtle graphics using the Ruby programming language instead of the Logo programming language.
+
+So what is Turtle Graphics?  What is it good for?
+
+In traditional Turtle graphics you control a turtle and you can tell the turtle how to move on the screen.  As the turtle moves he will draw a line whereever he travelled.  You can turn the turtle different directions and also change the color of the line he draws.  Here is an example:
+
+
+In Purugo you control a Minecraft creature.  Instead of choosing a pen color, you get to choose a block type.  You can move the create in 3-Dimensions.  Most importantly, you can make large creations in a short amount of time.  Want to make a sandston pyramid in a minute?
+
+
+
+# Tutorial
+
+Each of these links provides a walk through the various features of Purogo.  You are encouraged to go through them in order, but they are broken up into smaller entries so it is easier to navigate.  Go forth a make your Minecraft world a better place!
