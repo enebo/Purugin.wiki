@@ -4,13 +4,13 @@ Purogo (Pronounced "Pro-go") is inspired from the educational language Logo.  Mo
 
 So what is Turtle Graphics?  What is it good for?
 
-In traditional Turtle graphics you control a turtle and you can tell the turtle how to move on the screen.  As the turtle moves he will draw a line whereever he travelled.  You can turn the turtle different directions and also change the color of the line he draws.  Here is an example:
+In traditional Turtle graphics you control a turtle and you can tell the turtle how to move on the screen.  As the turtle moves he will draw a line wherever he traveled.  You can turn the turtle different directions and also change the color of the line he draws.  Here is an example:
 
 [[/images/turtle.png|align=center]]
 
 You can make amazing 2D graphics with turtle graphics, but not from with in Minecraft.  To do that you need to use Purogo!
 
-In Purugo you control a Minecraft creature.  Instead of choosing a pen color, you get to choose a block type.  You can move the create in 3-Dimensions.  Most importantly, you can make large creations in a short amount of time.  Want to make a gold ore pyramid in a minute?
+In Purugo you control a Minecraft creature.  Instead of choosing a pen color, you get to choose a block type.  You can move the creature in 3-Dimensions.  Most importantly, you can make large creations in a short amount of time.  Want to make a gold ore pyramid in a minute?
 
 [[/images/pyramid.png|align=center]]
 
