@@ -24,4 +24,8 @@ Welcome to the documentation of Purugin.  Please consider contributing content t
 
 [[Tasks]] - Running stuff in the background
 
+# Using Purogo
+
+[[Purogo/Introduction]] - What and how to use Purugins 3D building system modelled after Logo/Turtle graphics.
+
 
