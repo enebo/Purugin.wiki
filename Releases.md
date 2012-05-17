@@ -16,6 +16,12 @@ Using any Ruby 1.9 runtime:
     ruby19 bin/install
 
 This retrieves all bits you need and puts them into ../minecraft.
+
+# 1.2.5.1 (purogo a go go)
+
+1. Use EntityType instead of LivingEntity since it was deprecated
+1. Addition of massive logo-like turtle graphics purugin (see [[Purogo/Introduction]]).
+
 # 1.2.4.1 (doh...24 hour release)
 
 1. Updated bits.yml to use DEVELOPMENT build of 1.2.4 of craftbukkit.jar
