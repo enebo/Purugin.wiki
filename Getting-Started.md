@@ -40,6 +40,3 @@ Manual setup without using install:
 If you are running an earlier version of Minecraft (must be a little familiar with git or github):
 
 You can follow the same instructions, but when you download Purugin.jar you can look at the tags and co the tag which matches the version you want to run (1.7.3.1 is for minecraft 1.7.3 and the 1 means first build which works for this version.  You should always choose the tag with the largest fourth number (1.7.3.6 is better than 1.7.3.1).  For each tag I am placing a Purugin.jar in the root of the project directory.
-
-## An installation tutorial which should work on all Operating systems
-<iframe width="560" height="315" src="http://www.youtube.com/embed/kVXtBGpS50Y" frameborder="0" allowfullscreen></iframe>
