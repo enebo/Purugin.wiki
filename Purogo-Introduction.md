@@ -8,9 +8,9 @@ In traditional Turtle graphics you control a turtle and you can tell the turtle 
 
 [[/images/turtle.png|align=center]]
 
-In Purugo you control a Minecraft creature.  Instead of choosing a pen color, you get to choose a block type.  You can move the create in 3-Dimensions.  Most importantly, you can make large creations in a short amount of time.  Want to make a sandston pyramid in a minute?
+In Purugo you control a Minecraft creature.  Instead of choosing a pen color, you get to choose a block type.  You can move the create in 3-Dimensions.  Most importantly, you can make large creations in a short amount of time.  Want to make a gold ore pyramid in a minute?
 
-
+[[/images/pyramid.png|align=center]]
 
 # Tutorial
 
