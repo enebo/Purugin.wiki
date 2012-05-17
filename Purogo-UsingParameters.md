@@ -40,4 +40,4 @@ The last thing to be aware of is we are now using this length variable lower dow
     forward length
 ```
 
-Now we will go any length we pass in from the draw command.  Let's continue by generalizing all polygons in [[Purogo/MoreRubyMoreFun.md]].
+Now we will go any length we pass in from the draw command.  Let's continue by generalizing all polygons in [[Purogo/MoreRubyMoreFun]].
