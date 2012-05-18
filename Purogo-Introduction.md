@@ -22,3 +22,5 @@ Each of these links provides a walk through the various features of Purogo.  You
 1. [[Purogo/ReducingRepetitionWithRuby]] - Make it smaller using times
 1. [[Purogo/UsingParameters]] - Allow drawings to accept variable parameters
 1. [[Purogo/MoreRubyMoreFun]] - Use more parameters to make polygons
+1. [[Purogo-CustomizingOurDrawings]] - Let's change things up
+1. [[Purogo-MovingAround]] - More commands for orientation and movement
