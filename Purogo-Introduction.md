@@ -24,3 +24,5 @@ Each of these links provides a walk through the various features of Purogo.  You
 1. [[Purogo/MoreRubyMoreFun]] - Use more parameters to make polygons
 1. [[Purogo-CustomizingOurDrawings]] - Let's change things up
 1. [[Purogo-MovingAround]] - More commands for orientation and movement
+1. [[Purogo-MakingNamedBlocks]] - Lets learn about composition within a drawing
+1. [[Purogo-MyFirst3DDrawing]] - Time to take it up a notch to 3D
