@@ -11,7 +11,7 @@ turtle("is this a hexagon") do |*args|
 
   6.times do
     forward length
-    turnright 60
+    turnleft 60
   end
 end
 ```

@@ -13,7 +13,7 @@ turtle("simple square") do
 end
 ```
 
-Run this (/draw square) a few times before moving on (see Purogo/DrawingAndUndrawing).
+Run this (/draw square) a few times before moving on (see Purogo/DrawingAndUndrawing).  It should look something like: 
 
 Let's break this program down by the unique lines in the program.  The first line indicates we want to start a turtle session called 'simple square':
 
@@ -21,7 +21,7 @@ Let's break this program down by the unique lines in the program.  The first lin
 turtle("simple square") do
 ```
 
-Remember in ruby all 'do' statements must end in an end:
+Remember in ruby all 'do' statements must end in an 'end':
 
 ```ruby
 end

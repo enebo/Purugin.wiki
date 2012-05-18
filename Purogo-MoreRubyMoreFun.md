@@ -44,3 +44,4 @@ Remember that for regular polygons the angle to turn is this simple equation rig
 ```ruby
     turnright angle
 ```
+Let's now take a break and learn about how to customize our programs a bit more in [[Purogo/CustomizingOurDrawings]].

@@ -18,10 +18,7 @@ In Purugo you control a Minecraft creature.  Instead of choosing a pen color, yo
 
 Each of these links provides a walk through the various features of Purogo.  You are encouraged to go through them in order, but they are broken up into smaller entries so it is easier to navigate.  Go forth a make your Minecraft world a better place!
 
-[[Purogo/MyFirstDrawing]] - Let's get started!
-
-[[Purogo/ReducingRepetitionWithRuby]] - Make it smaller using times
-
-[[Purogo/UsingParameters]] - Allow drawings to accept variable parameters
-
-[[Purogo/MoreRubyMoreFun]] - Use more parameters to make polygons
+1. [[Purogo/MyFirstDrawing]] - Let's get started!
+1. [[Purogo/ReducingRepetitionWithRuby]] - Make it smaller using times
+1. [[Purogo/UsingParameters]] - Allow drawings to accept variable parameters
+1. [[Purogo/MoreRubyMoreFun]] - Use more parameters to make polygons
