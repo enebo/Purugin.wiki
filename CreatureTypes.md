@@ -1,0 +1,1 @@
+Minecraft has many creatures which can be used from Purugin extensions or Purogo drawings: :creeper, :skeleton, :spider, :giant, :zombie, :slime, :ghast, :pigzombie, :enderman, :cavespider, :silverfish, :blaze, :lavaslime, :pig, :sheep, :cow, :chicken, :squid, :wolf, :mushroomcow, :snowman, :ozelot, :villagergolem, :villager

@@ -13,7 +13,7 @@ turtle("simple square") do
 end
 ```
 
-Run this (/draw square) a few times before moving on (see Purogo/DrawingAndUndrawing).  It should look something like: 
+Run this (/draw square) a few times before moving on (see Purogo/DrawingAndUndrawing).
 
 Let's break this program down by the unique lines in the program.  The first line indicates we want to start a turtle session called 'simple square':
 
