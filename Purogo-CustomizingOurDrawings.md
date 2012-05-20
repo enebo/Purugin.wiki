@@ -22,7 +22,7 @@ Now draw this (/draw square1) and check it out.  Notice that the chicken has bee
 turtle("no longer a square", :pig) do
 ```
 
-We see a new second argument :pig.  Simple huh? Check out this like of valid [[CreatureTypes]].  The other obvious new method we have is:
+We see a new second argument :pig.  Simple huh? Check out this list of valid [[CreatureTypes]].  The other obvious new method we have is:
 
 ```ruby
   block :pumpkin
