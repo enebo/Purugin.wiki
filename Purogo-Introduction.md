@@ -18,11 +18,21 @@ In Purugo you control a Minecraft creature.  Instead of choosing a pen color, yo
 
 Each of these links provides a walk through the various features of Purogo.  You are encouraged to go through them in order, but they are broken up into smaller entries so it is easier to navigate.  Go forth a make your Minecraft world a better place!
 
-1. [[Purogo/MyFirstDrawing]] - Let's get started!
-1. [[Purogo/ReducingRepetitionWithRuby]] - Make it smaller using times
-1. [[Purogo/UsingParameters]] - Allow drawings to accept variable parameters
-1. [[Purogo/MoreRubyMoreFun]] - Use more parameters to make polygons
-1. [[Purogo-CustomizingOurDrawings]] - Let's change things up
-1. [[Purogo-MovingAround]] - More commands for orientation and movement
-1. [[Purogo-MakingNamedBlocks]] - Lets learn about composition within a drawing
-1. [[Purogo-MyFirst3DDrawing]] - Time to take it up a notch to 3D
+[[Purogo/MyFirstDrawing]] - Let's get started!
+
+[[Purogo/ReducingRepetitionWithRuby]] - Make it smaller using times
+
+[[Purogo/UsingParameters]] - Allow drawings to accept variable parameters
+
+[[Purogo/MoreRubyMoreFun]] - Use more parameters to make polygons
+
+[[Purogo/CustomizingOurDrawings]] - Let's change things up
+
+[[Purogo/MovingAround]] - More commands for orientation and movement
+
+[[Purogo/MakingNamedBlocks]] - Lets learn about composition within a drawing
+
+[[Purogo/MyFirst3DDrawing]] - Time to take it up a notch to 3D
+
+[[Purogo/MyFirstTower]] - Make that cube work for you
+
