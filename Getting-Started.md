@@ -15,4 +15,4 @@ If you do not have a Minecraft server installation you can look at CraftBukkit's
 
 Once you have Purugin.jar installed in the Purugin's directory you can start your server as described in CraftBukkits documentation.  I typically use:
 
-    java -Xms1024M -Xmx1024M -cp craftbukkit-0.0.1-SNAPSHOT.jar org.bukkit.craftbukkit.Main
+    GEM_HOME=./gems java -Xms1024M -Xmx1024M -jar craftbukkit.jar
