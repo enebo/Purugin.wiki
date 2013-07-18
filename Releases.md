@@ -1,21 +1,13 @@
 # About releases
 
-All releases are listed here.  Note that running bin/install always retrieves the latest stable release.  If you upgrade your client past the version of Minecraft supported by Purugin, then you will need to wait until Purugin development catches up.
+All releases are not hosted on dev.bukkit.org like all other Bukkit-based plugins.  You can go to [Purugin's files page](http://dev.bukkit.org/bukkit-plugins/purugin/files/) to get the latest release.
 
-The version numbers listed are of the format:
+# 1.5.2-R1.0 (Nameless)
 
-   {1.8.1}.{n} 
+Update Purugin to 1.5.2 including new event support for: BlockExpEvent, EntityPortalEvent, EntityPortalExitEvent, HangingBreakByEntityEvent, HangingBreakEvent, HangingEvent, HangingPlaceEvent, FurnaceExtractEvent, InventoryCreativeEvent, InventoryDragEvent, InventoryInteractEvent, InventoryMoveItemEvent, InventoryPickupItemEvent, PlayerEditBookEvent, PlayerItemConsumeEvent.  
 
-Where the all but the last digit represent the Minecraft release and the last digit represents the particular release of Purugin against that version.  1.8.1.2 is the second release of Purugin which works for Minecraft 1.8.1.  Note, that if are running an older version of Minecraft server you can get the top-level Purugin.jar in the repository clone using these versions of git tags (if you don't understand this I recommend upgrading to the latest version).
-
-# Updating releases
-
-Using any Ruby 1.9 runtime:
-
-    git clone git://github.com/enebo/Purugin.git
-    ruby19 bin/install
-
-This retrieves all bits you need and puts them into ../minecraft.
+* new item_stack method: item_stack(:iron_ingot),  item_stack(:iron_ingot, 10))
+* new shaped_recipe method: server.add_recipe shaped_recipe(item_stack(:sand, 10), "xy\nyx\n", x: :wood, y: :gravel))
 
 # 1.2.5.1 (purogo a go go)
 
