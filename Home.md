@@ -1,4 +1,4 @@
-[[/images/purugin_logo_big.png|align=center]]
+[[/images/purugin_logo_big.png|align=left]]
 
 Welcome to the documentation of Purugin.  Please consider contributing content to this wiki.  Over time this will get filled out by core contributors, but any help you can provide will be appreciated.
 
