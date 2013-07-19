@@ -10,7 +10,7 @@ So create a file in your plugins directory called hello.rb and start to fill it 
 
 The first line represents you are making a plain-old Ruby class.  This is really just an normal class until line two where we include Purugin::Plugin.  This line will let Purugin know this is going to be a plugin.  The third line is the metadata for this plugin.  'HelloWorld' and 0.1 will be printed to the console when the plugin is enabled of disabled.  
 
-All plugins in both Purugin and Bukkit (<-- API Purugin builds on top of) have the follow life-cycle:
+All plugins in both Purugin and Bukkit (<-- API Purugin builds on top of) have the following life-cycle:
 
   * on_load: Plugin has been loaded but not enabled yet.  All plugins get loaded before enabled so plugin dependencies can be resolved when on_enable happens.
   * on_enable: Plugin is starting.  This is where you put most of your magic: register events, commands, background tasks, etc...
