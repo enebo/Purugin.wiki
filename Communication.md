@@ -14,7 +14,7 @@ console 'Purugin stopped'
 
 ##Yourself
 
-The real method for this is send_message.  This seemed too long and I got annoyed typing it, so I made an alias to a msg:
+The Bukkit API method for this is 'send_message'.  This seemed too long and I got annoyed typing it, so I made an alias to a msg:
 
 ```ruby
 person.msg 'You have died'
