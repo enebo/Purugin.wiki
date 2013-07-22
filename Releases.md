@@ -2,7 +2,7 @@
 
 All releases are not hosted on dev.bukkit.org like all other Bukkit-based plugins.  You can go to [Purugin's files page](http://dev.bukkit.org/bukkit-plugins/purugin/files/) to get the latest release.
 
-# 1.5.2-R1.0 (Nameless)
+# 1.5.2-R1.0 (Nameless) [jar](http://dev.bukkit.org/media/files/719/741/purugin-1.5.2-R1.0.1-bukkit-1.5.2-R1.0.jar)
 
 Update Purugin to 1.5.2 including new event support for: BlockExpEvent, EntityPortalEvent, EntityPortalExitEvent, HangingBreakByEntityEvent, HangingBreakEvent, HangingEvent, HangingPlaceEvent, FurnaceExtractEvent, InventoryCreativeEvent, InventoryDragEvent, InventoryInteractEvent, InventoryMoveItemEvent, InventoryPickupItemEvent, PlayerEditBookEvent, PlayerItemConsumeEvent.  
 
