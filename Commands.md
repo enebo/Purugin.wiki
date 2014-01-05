@@ -58,11 +58,11 @@ The first concept in the language is alternations (the '|' or OR). We can see th
 
 So this command has four diferent sub-command patterns in it.  If you wanted to add more then you just add more alternations ('|').
 
-Let's look at 'help' and 'stop' first since they are both examples of barewords.  This will match '/track help' and '/track stop'.  When the match is made it will execute the methods _track_help_ and _track_stop_ respectively.
+Let's look at 'help' and 'stop' first since they are both examples of barewords.  This will match '/track help' and '/track stop'.  When the match is made it will execute the methods _track\_help_ and _track\_stop_ respectively.
 
 Not let's look at the last one \{waypoint\}.  This represents a variable.  So it says I will accept any single value and I will call a method called _track_ and supply this variables value to that method.
 
-Finally we will look at the first alternation \<status\>.  The syntax \<status\> itself is a name specifier.  It allows us to override which name we want to call.  In this case when this first alternation matches then we will call _track_status_.  So what is the match here?  There is nothing but the name specifier?  So we will match this rule when no values are submitted (aka '/track').  This empty alternation is generally very common in commands.
+Finally we will look at the first alternation \<status\>.  The syntax \<status\> itself is a name specifier.  It allows us to override which name we want to call.  In this case when this first alternation matches then we will call _track\_status_.  So what is the match here?  There is nothing but the name specifier?  So we will match this rule when no values are submitted (aka '/track').  This empty alternation is generally very common in commands.
 
 A question you may ask yourself is why did we bother to use a name specifier to the empty match alternation?  Or perhaps what would happen if you did not give a name specifier?  The answer to the second question is we would dispatch to _track_.  Notice, that we would have then been dispatching \<status\> and \{waypoint\} alternations to the same method.  It is nicer to not do that so we picked to give one rule their own name specifier.
 
@@ -126,7 +126,7 @@ Variables by themselves are useful for checking argument counts (e.g. arity spli
          '<status> | help | stop | {waypoint:valid_wp}')
 ```
 
-Here we can see in the last alternation we specify that the waypoint is of type _valid_wp_.  Immediately above this command declaration we can see the type declaration for valid_wp.  
+Here we can see in the last alternation we specify that the waypoint is of type _valid\_wp_.  Immediately above this command declaration we can see the type declaration for _valid\_wp_.  
 
 You should notice two things about this type declaration:
 
