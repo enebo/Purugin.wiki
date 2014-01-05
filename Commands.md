@@ -1,4 +1,4 @@
-= Example
+# Example
 
 [Note: Stream of consciousness documentation on command subsystem...rough draft++]
 
@@ -24,7 +24,7 @@ The third argument is a syntax description.  When this argument is provided with
 
 The block itself is the actual logic of the command.  This command just makes sure we have given any argument for our new nickname and then sets it.  It then give a message back to the player saying that their nickname has been changed.
 
-= Command methods
+# Command methods
 
 player_command, console_command - commands that can be executed by either the player of the console but not both.  In the case of player_command this also means we need to satisfy permissions to execute (console is already a god so it has no permissions check).
 
@@ -34,11 +34,11 @@ command - Generic version of a command where you need to specify all fields
 
 TODO: Break these down and explain all fields
 
-= Command syntax language
+# Purugin Syntax Language (PSL)
 
 The block-version illustrated at the top of the page is perfect for simple commands.  Once your commands start having a more varied or complicated syntax there is a better way.  You can use the Purugin Syntax Language (PSL).  This language was created to combat 1/3+ of a plugin being if/else logic.  This language requires a little knowledge but once learned can reduce the redundant boilerplate of command line processing logic.
 
-== First example
+## First example
 
 Let's use a rich example and break it down:
 
@@ -51,20 +51,20 @@ First thing to notice is that no block is supplied.  This is because argument 3 
 
 The first concept in the language is alternations (the '|' or OR). We can see this track command has four of them:
 
-1. <status>
+1. \<status\>
 1. help
 1. stop
-1 {waypoint}
+1 \{waypoint\}
 
 So this command has four diferent sub-command patterns in it.  If you wanted to add more then you just add more alternations ('|').
 
 Let's look at 'help' and 'stop' first since they are both examples of barewords.  This will match '/track help' and '/track stop'.  When the match is made it will execute the methods _track_help_ and _track_stop_ respectively.
 
-Not let's look at the last one {waypoint}.  This represents a variable.  So it says I will accept any single value and I will call a method called _track_ and supply this variables value to that method.
+Not let's look at the last one \{waypoint\}.  This represents a variable.  So it says I will accept any single value and I will call a method called _track_ and supply this variables value to that method.
 
-Finally we will look at the first alternation <status>.  The syntax <status> itself is a name specifier.  It allows us to override which name we want to call.  In this case when this first alternation matches then we will call _track_status_.  So what is the match here?  There is nothing but the name specifier?  So we will match this rule when no values are submitted (aka '/track').  This empty alternation is generally very common in commands.
+Finally we will look at the first alternation \<status\>.  The syntax \<status\> itself is a name specifier.  It allows us to override which name we want to call.  In this case when this first alternation matches then we will call _track_status_.  So what is the match here?  There is nothing but the name specifier?  So we will match this rule when no values are submitted (aka '/track').  This empty alternation is generally very common in commands.
 
-A question you may ask yourself is why did we bother to use a name specifier to the empty match alternation?  Or perhaps what would happen if you did not give a name specifier?  The answer to the second question is we would dispatch to _track_.  Notice, that we would have then been dispatching <status> and {waypoint} alternations to the same method.  It is nicer to not do that so we picked to give one rule their own name specifier.
+A question you may ask yourself is why did we bother to use a name specifier to the empty match alternation?  Or perhaps what would happen if you did not give a name specifier?  The answer to the second question is we would dispatch to _track_.  Notice, that we would have then been dispatching \<status\> and \{waypoint\} alternations to the same method.  It is nicer to not do that so we picked to give one rule their own name specifier.
 
 == Making the Ruby methods
 
