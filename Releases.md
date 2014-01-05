@@ -4,7 +4,7 @@ You can go to [Purugin's files page](http://dev.bukkit.org/bukkit-plugins/purugi
 
 0.7.0 (command syntax language) - built against Bukkit 1.7.2-R0.2
 
-This release has added a new [Command] syntax release.  It also includes a smattering of more convenience methods.  Hopefully from this point on I will keep a better history of what has changed from release to release.
+This release has added a new [[Command]] syntax release.  It also includes a smattering of more convenience methods.  Hopefully from this point on I will keep a better history of what has changed from release to release.
 
 # The versions below use an old versioning scheme and this record is being kept for posterity
 
