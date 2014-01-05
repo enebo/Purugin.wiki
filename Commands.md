@@ -64,7 +64,7 @@ Not let's look at the last one \{waypoint\}.  This represents a variable.  So it
 
 Finally we will look at the first alternation \<status\>.  The syntax \<status\> itself is a name specifier.  It allows us to override which name we want to call.  In this case when this first alternation matches then we will call *track_status*.  So what is the match here?  There is nothing but the name specifier?  So we will match this rule when no values are submitted (aka '/track').  This empty alternation is generally very common in commands.
 
-A question you may ask yourself is why did we bother to use a name specifier to the empty match alternation?  Or perhaps what would happen if you did not give a name specifier?  The answer to the second question is we would dispatch to *track*.  Notice, that we would have then been dispatching \<status\> and \{waypoint\} alternations to the same method.  It is nicer to not do that so we picked to give one rule their own name specifier.
+A question you may ask yourself is why did we bother to use a name specifier to the empty match alternation?  Or perhaps what would happen if you did not give a name specifier?  The answer to the second question is we would dispatch to *track*.  Notice, that we would have then been dispatching \<status\> and \{waypoint\} alternations to the same method.  It is nicer to not do that so we picked to give one rule their own name specifier.  Namely, the empty alternation will dispatch to *track_status*.  Syntactically it even makes the empty alternation actually look like a rule.
 
 == Making the Ruby methods
 
