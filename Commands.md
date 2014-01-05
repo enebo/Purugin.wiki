@@ -54,7 +54,7 @@ The first concept in the language is alternations (the '|' or OR). We can see th
 1. \<status\>
 1. help
 1. stop
-1 \{waypoint\}
+1. \{waypoint\}
 
 So this command has four diferent sub-command patterns in it.  If you wanted to add more then you just add more alternations ('|').
 
