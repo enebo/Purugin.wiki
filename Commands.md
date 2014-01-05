@@ -60,7 +60,7 @@ So this command has four diferent sub-command patterns in it.  If you wanted to 
 
 Let's look at 'help' and 'stop' first since they are both examples of barewords.  This will match '/track help' and '/track stop'.  When the match is made it will execute the methods *track_help* and *track_stop* respectively.
 
-Not let's look at the last one \{waypoint\}.  This represents a variable.  So it says I will accept any single value and I will call a method called *track* and supply this variables value to that method.
+Not let's look at the last one \{waypoint\}.  This represents a variable.  So it says I will accept any single value and I will call a method called *track* and supply this variable's value to that method.
 
 Finally we will look at the first alternation \<status\>.  The syntax \<status\> itself is a name specifier.  It allows us to override which name we want to call.  In this case when this first alternation matches then we will call *track_status*.  So what is the match here?  There is nothing but the name specifier?  So we will match this rule when no values are submitted (aka '/track').  This empty alternation is generally very common in commands.
 
