@@ -3,7 +3,7 @@ You have two routes:
 # I am not a 'Java' programmer
 
 1. Download version of [Purugin.jar](http://dev.bukkit.org/bukkit-plugins/purugin/files/)
-1. copy Purugin.jar into your servers plugins directory.  If you are unfamiliar with setting up your own CraftBukkit server for Minecraft you should visit the page[setting up a server](http://wiki.bukkit.org/Setting_up_a_server).
+1. copy Purugin.jar into your servers plugins directory.  If you are unfamiliar with setting up your own CraftBukkit server for Minecraft you should visit the page [setting up a server](http://wiki.bukkit.org/Setting_up_a_server).
 1. Download latest version of jruby-complete.jar from http://www.jruby.org/download.  Be sure to get jruby-complete jar. 
 1. Copy jruby-complete.jar to your minecraft server directory (sibling of your plugins directory).
 
