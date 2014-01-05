@@ -36,7 +36,7 @@ TODO: Break these down and explain all fields
 
 # Purugin Syntax Language (PSL)
 
-The block-version illustrated at the top of the page is perfect for simple commands.  Once your commands start having a more varied or complicated syntax there is a better way.  You can use the Purugin Syntax Language (PSL).  This language was created to combat 1/3+ of a plugin being if/else logic.  This language requires a little knowledge but once learned can reduce the redundant boilerplate of command line processing logic.
+The block-version illustrated at the top of the page is perfect for simple commands.  Once your commands start having a more varied or complicated syntax there is a better way.  You can use the Purugin Syntax Language (PSL).  This language was created to combat 1/3+ of a plugin being if/else logic.  This language requires a little knowledge but once learned you can reduce the redundant boilerplate of command line processing logic.
 
 ## First example
 
