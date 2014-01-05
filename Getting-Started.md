@@ -7,11 +7,20 @@ You have two routes:
 1. Download latest version of jruby-complete.jar from http://www.jruby.org/download.  Be sure to get jruby-complete jar. 
 1. Copy jruby-complete.jar to your minecraft server directory (sibling of your plugins directory).
 
-To execute the server you need a slightly special command-line:
+To execute the server you need a slightly special command-line (on Unix/Mac systems):
 
 ```text
     GEM_HOME=./gems java -Xms1024M -Xmx1024M -cp jruby-complete.jar:craftbukkit.jar org.bukkit.craftbukkit.Main
 ```
+
+Or on windows:
+
+```text
+    set GEM_HOME=.\gems
+    java -Xms1024M -Xmx1024M -cp jruby-complete.jar;craftbukkit.jar org.bukkit.craftbukkit.Main
+```
+
+Putting these commands into a run.sh (linux) or run.bat (windows) can save a bunch of typing.
 
 # I want to build Purugin myself
 
