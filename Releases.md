@@ -1,6 +1,12 @@
 # About releases
 
-All releases are not hosted on dev.bukkit.org like all other Bukkit-based plugins.  You can go to [Purugin's files page](http://dev.bukkit.org/bukkit-plugins/purugin/files/) to get the latest release.
+You can go to [Purugin's files page](http://dev.bukkit.org/bukkit-plugins/purugin/files/) to get the latest release.
+
+0.7.0 (command syntax language) - built against Bukkit 1.7.2-R0.2
+
+This release has added a new [Command] syntax release.  It also includes a smattering of more convenience methods.  Hopefully from this point on I will keep a better history of what has changed from release to release.
+
+# The versions below use an old versioning scheme and this record is being kept for posterity
 
 # 1.5.2-R1.0 (Nameless) [jar](http://dev.bukkit.org/media/files/719/741/purugin-1.5.2-R1.0.1-bukkit-1.5.2-R1.0.jar)
 
