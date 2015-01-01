@@ -22,6 +22,10 @@ Or on windows:
 
 Putting these commands into a run.sh (linux) or run.bat (windows) can save a bunch of typing.
 
+If your using [Glowstone](http://www.glowstone.net/) instead of CraftBukkit change `craftbukkit.jar` to `glowstone.jar`
+ and change `org.bukkit.craftbukkit.Main` to `net.glowstone.GlowServer`.
+This was only tested using very simple Purugin plugins.
+
 # I want to build Purugin myself
 
 To get a working Purugin.jar you should:
