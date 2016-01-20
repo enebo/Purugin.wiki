@@ -8,7 +8,7 @@ class ExamplePlugin
 
   def on_enable
     event(:player_join) do |s|
-      server.broadcast_message yellow("#{s.display_name} has joined the game.")
+      server.broadcast_message yellow("#{s.player.display_name} has joined the game.")
     end
   end
 end
